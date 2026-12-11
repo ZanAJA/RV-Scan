@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- shield body -->
+  <path d="M32 4 L54 12 L54 30 Q54 48 32 60 Q10 48 10 30 L10 12 Z"
+        fill="#1a0303" stroke="#ff3038" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- crosshair -->
+  <line x1="32" y1="14" x2="32" y2="50" stroke="#ff3038" stroke-width="0.8" opacity="0.5"/>
+  <line x1="14" y1="32" x2="50" y2="32" stroke="#ff3038" stroke-width="0.8" opacity="0.5"/>
+  <!-- scan rings -->
+  <circle cx="32" cy="32" r="14" fill="none" stroke="#ff3038" stroke-width="1" opacity="0.6"/>
+  <circle cx="32" cy="32" r="9" fill="none" stroke="#ff3038" stroke-width="1.5" opacity="0.85"/>
+  <!-- scan sweep wedge -->
+  <path d="M32 32 L46 32 A14 14 0 0 0 41.9 22.1 Z" fill="#ff3038" opacity="0.35"/>
+  <!-- center dot -->
+  <circle cx="32" cy="32" r="2" fill="#ff3038"/>
+</svg>
